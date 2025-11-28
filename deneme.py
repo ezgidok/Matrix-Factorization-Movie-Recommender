@@ -66,7 +66,7 @@ for epoch in range(num_epochs):
         lambda_val = 0.01
         user_features[u_idx, :] += learning_rate * (error * movie_features[m_idx, :]
                                                      - lambda_val * user_features[u_idx, :])
-                 ##hata oranıyla günceller
+                 ##hata oranıyla güncellenir
         movie_features[m_idx, :] += learning_rate * (error * user_features[u_idx, :]
                                                       - lambda_val * movie_features[m_idx, :])
     
@@ -189,7 +189,6 @@ movies_df_path = '/Users/ezgidok/Downloads/ml-latest-small/movies.csv'
 movies_df = pd.read_csv(movies_df_path)
 movie_titles = movies_df.set_index('movieId')['title'].to_dict()
 
-# metrics calculaltion and plotting like loss, recall, precision, ndcg
 for movie_id, estimated_rating in top_recommendations:
     title = movie_titles.get(movie_id, f"Film ID: {movie_id}")
     print(f"{title} (Tahmini Puan: {estimated_rating:.2f})")
