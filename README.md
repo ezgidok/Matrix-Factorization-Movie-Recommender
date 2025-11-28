@@ -16,7 +16,7 @@ Amaç, kullanıcı–film etkileşim matrisini düşük boyutlu latent vektörle
   \hat{r}_{u,i} = \mu + b_u + b_i + p_u^T q_i
   \]
 
-- Optimizasyon:
+- Optimizasyonlar:
   - Stochastic Gradient Descent (SGD)
   - L2 regularization (`lambda_val`)
   - Learning rate düşürme ve **early stopping** mantığı
